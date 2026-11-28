@@ -77,7 +77,7 @@ export default [
 			},
 			{
 				description:
-					'A truth table generator which goes through all the possible combinations and lists them in a table.',
+					'A truth table generator which shows all assignments and the steps required.',
 				href: '/truth-table',
 				key: 'truth-table',
 				text: 'Truth table',
@@ -97,15 +97,13 @@ export default [
 				text: 'Unlock Office Documents',
 			},
 			{
-				description:
-					"A little page which imitates Samsung Health, but instead of actually exercising you can just modify the values right from your sofa. I made this so I don't have to do PE homework when I don't feel like doing it.",
+				description: 'A page which imitates the Samsung Health app.',
 				href: '/fake-fitness-app',
 				key: 'fake-fitness-app',
 				text: 'Fake Fitness App',
 			},
 			{
-				description:
-					'A simple page in which you can convert hex from and to rgb.',
+				description: 'A page where you can convert hex from and to RGB.',
 				href: '/hex-to-rgb',
 				key: 'hex-to-rgb',
 				text: 'Hex-RGB Converter',
