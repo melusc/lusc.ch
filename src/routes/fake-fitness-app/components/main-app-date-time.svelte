@@ -63,7 +63,7 @@
 	<div class="time-inputs">
 		<TimeInput bind:time={timeFrom} width="5ch" />
 		<span>
-			- {#if timeValid(timeFrom) && durationTimeSinceMidnightInSeconds !== false}{toTime(
+			- {#if durationTimeSinceMidnightInSeconds !== false && timeValid(timeFrom)}{toTime(
 					timeFrom,
 				)
 					.add(durationTimeSinceMidnightInSeconds, 's')
