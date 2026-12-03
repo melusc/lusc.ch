@@ -12,7 +12,7 @@
 		"rgb-hex": "^4.1.0"
 	},
 	"devDependencies": {
-		"@lusc/eslint-config": "^21.1.0",
+		"@lusc/eslint-config": "^22.0.0",
 		"@lusc/tsconfig": "^8.0.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.4.0",
