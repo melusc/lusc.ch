@@ -15,22 +15,22 @@
 		"@lusc/eslint-config": "^22.0.0",
 		"@lusc/tsconfig": "^8.0.0",
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@types/lodash-es": "^4.17.12",
 		"@types/node": "^26.6.11",
-		"@typescript-eslint/parser": "^8.74.0",
+		"@typescript-eslint/parser": "^8.75.0",
 		"eslint": "^10.16.0",
 		"eslint-plugin-svelte": "^3.24.1",
 		"prettier": "^3.10.2",
 		"prettier-plugin-svelte": "^4.2.0",
 		"rimraf": "^6.1.4",
-		"sass": "^1.108.2",
+		"sass": "^1.109.0",
 		"svelte": "^5.60.2",
 		"svelte-check": "^4.7.9",
 		"svelte-eslint-parser": "^1.13.0",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.1",
+		"vite": "^8.4.2",
 		"vitest": "^5.1.2"
 	},
 	"license": "GPL-3.0",
@@ -46,8 +46,8 @@
 		"test": "vitest run"
 	},
 	"engines": {
-		"node": "^26.14.0"
+		"node": "^26.15.0"
 	},
 	"version": "1.0.0",
-	"packageManager": "pnpm@12.26.0"
+	"packageManager": "pnpm@12.28.0"
 }
