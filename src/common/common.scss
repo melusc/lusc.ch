@@ -14,18 +14,6 @@
 */
 
 @use './fonts/OpenSans-Regular.scss';
-@use './theme.scss' as *;
-
-:root {
-	--blue: #{$blue};
-	--red: #{$red};
-	--green: #{$green};
-	--bg: #{$bg};
-	--text: #{$text};
-	--border: #{$border};
-	--card: #{$card};
-	--anchor: #{$anchor};
-}
 
 html,
 body,

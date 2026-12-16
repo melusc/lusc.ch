@@ -15,69 +15,52 @@
 
 <script lang="ts">
 	import Github from './icons/github.svelte';
+
+	import {resolve} from '$app/paths';
 </script>
 
-<nav>
-	<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-	<a class="home-link" href="/">lusc.ch</a>
-
-	<a
-		class="github"
-		href="https://github.com/melusc"
-		rel="noreferrer noopener"
-		aria-label="GitHub"
-	>
-		<Github />
-	</a>
-</nav>
+<header>
+	<div class="header-start">
+		<a href={resolve('/')}>lusc.ch</a>
+	</div>
+	<div class="header-end">
+		<a href="https://github.com/melusc" rel="noreferrer noopener">
+			<Github />
+		</a>
+	</div>
+</header>
 
 <style lang="scss">
-	@use '../vars' as *;
+	@use 'sass:color';
+	@use '../../../common/theme.scss' as *;
 
-	nav {
-		position: sticky;
-		top: 0;
-		z-index: 10;
+	header {
+		background-color: $card;
+		padding: 1.5em 1em;
 
+		display: grid;
+		grid-template-columns: auto 1fr auto;
+		align-items: center;
+
+		box-shadow: 0 2px 7px color.adjust($card, $lightness: -7%);
+	}
+
+	.header-start {
+		grid-column: 1;
+	}
+
+	.header-end {
+		grid-column: 3;
+		justify-content: flex-end;
+	}
+
+	.header-end,
+	.header-start {
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
-
-		padding: 18px $content-padding;
-		font-size: 22px;
-
-		background-color: rgba($bg, 0.82);
-		backdrop-filter: blur(10px);
-		border-bottom: 1px solid $border-strong;
 	}
 
-	.home-link {
-		font-weight: 600;
-		letter-spacing: 0.02em;
-
-		color: $accent;
-		text-decoration: none;
-	}
-
-	.github {
-		display: inline-flex;
-
-		color: $muted;
-		transition: color 0.15s ease;
-
-		&:hover {
-			color: $text;
-		}
-
-		:global(svg) {
-			height: 1em;
-			width: 1em;
-		}
-	}
-
-	@media (max-width: 700px) {
-		nav {
-			padding: 18px $content-padding-mobile;
-		}
+	header :global(svg) {
+		height: 1.7em;
 	}
 </style>
